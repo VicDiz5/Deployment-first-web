@@ -1,0 +1,25 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+    font-family: sans-serif;
+}
+
+.main-container {
+    text-align: center;
+}
+
+.cuadro-indigo {
+    background-color: indigo;
+    color: whitesmoke;
+    padding: 20px 40px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
